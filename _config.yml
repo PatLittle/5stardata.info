@@ -1,6 +1,6 @@
 # Site settings
-url: http://5stardata.info
-baseurl: ""
+url: 5stardata.info
+baseurl: https://patlittle.github.io
 
 # Translated Languages
 languages:
